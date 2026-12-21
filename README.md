@@ -110,6 +110,7 @@ This repository runs a weekly **Research Assistant Agent** via GitHub Actions to
 | [OpenRSI](https://github.com/FrontisAI/OpenRSI) | Open stack for recursive self-improvement in machine learning engineering, including OpenMLE and Frontis-MA1. | ![GitHub stars](https://img.shields.io/github/stars/FrontisAI/OpenRSI?style=flat-square) |
 | [R&D-Agent](https://github.com/microsoft/RD-Agent) | Microsoft's research & development agent for ML tasks. | ![GitHub stars](https://img.shields.io/github/stars/microsoft/RD-Agent?style=flat-square) |
 | [SELA](https://github.com/FoundationAgents/MetaGPT/tree/main/metagpt/ext/sela) | Tree-Search Enhanced LLM Agents for AutoML using MCTS. Part of MetaGPT. | ![GitHub stars](https://img.shields.io/github/stars/FoundationAgents/MetaGPT?style=flat-square) |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | - |
 
 ---
 
