@@ -100,7 +100,7 @@ This repository runs a weekly **Research Assistant Agent** via GitHub Actions to
 | [EvoDS](https://github.com/usail-hkust/EvoDS) | Self-evolving data science agent that learns reusable skills and compresses long-horizon context. KDD 2026. | ![GitHub stars](https://img.shields.io/github/stars/usail-hkust/EvoDS?style=flat-square) |
 | [FM Agent](https://github.com/baidubce/FM-Agent) | Baidu's foundation model agent for ML engineering tasks. | ![GitHub stars](https://img.shields.io/github/stars/baidubce/FM-Agent?style=flat-square) |
 | [FOREAGENT](https://github.com/zjunlp/predict-before-execute) | Predict-then-Verify ML agent using run-free preference prediction to reduce expensive execution loops. | ![GitHub stars](https://img.shields.io/github/stars/zjunlp/predict-before-execute?style=flat-square) |
-| [InternAgent](https://github.com/InternScience/InternAgent) | Unified framework for long-horizon scientific discovery, including ML algorithm design (InternAgent-1.5). The MLE-bench entry used DeepSeek-R1. | ![GitHub stars](https://img.shields.io/github/stars/InternScience/InternAgent?style=flat-square) |
+| [InternAgent](https://github.com/InternScience/SageAgent) | Unified framework for long-horizon scientific discovery, including ML algorithm design (InternAgent-1.5). The MLE-bench entry used DeepSeek-R1. | ![GitHub stars](https://img.shields.io/github/stars/InternScience/SageAgent?style=flat-square) |
 | [LADS (LightAutoDS)](https://github.com/sb-ai-lab/LADS) | Multi-AutoML agentic system combining LLM code generation with AutoGluon, LightAutoML, and FEDOT. | ![GitHub stars](https://img.shields.io/github/stars/sb-ai-lab/LADS?style=flat-square) |
 | [MLEvolve](https://github.com/InternScience/MLEvolve) | Self-evolving multi-agent framework for ML algorithm discovery using progressive Monte Carlo graph search and retrospective memory. | ![GitHub stars](https://img.shields.io/github/stars/InternScience/MLEvolve?style=flat-square) |
 | [MLE-STAR](https://research.google/blog/mle-star-a-state-of-the-art-machine-learning-engineering-agents/) | Google's ML engineering agent using web search and targeted code block refinement. Built with ADK. | - |
@@ -109,6 +109,7 @@ This repository runs a weekly **Research Assistant Agent** via GitHub Actions to
 | [OpenHands](https://github.com/OpenHands/OpenHands) | Open-source AI software development agent adaptable to ML tasks. | ![GitHub stars](https://img.shields.io/github/stars/OpenHands/OpenHands?style=flat-square) |
 | [OpenRSI](https://github.com/FrontisAI/OpenRSI) | Open stack for recursive self-improvement in machine learning engineering, including OpenMLE and Frontis-MA1. | ![GitHub stars](https://img.shields.io/github/stars/FrontisAI/OpenRSI?style=flat-square) |
 | [R&D-Agent](https://github.com/microsoft/RD-Agent) | Microsoft's research & development agent for ML tasks. | ![GitHub stars](https://img.shields.io/github/stars/microsoft/RD-Agent?style=flat-square) |
+| [Repo2Reproduce](https://github.com/AMD-AGI/Repo2Reproduce) | Skill-guided agent that reproduces a reported ML result from the paper and its repository, including ROCm porting. | ![GitHub stars](https://img.shields.io/github/stars/AMD-AGI/Repo2Reproduce?style=flat-square) |
 | [SELA](https://github.com/FoundationAgents/MetaGPT/tree/main/metagpt/ext/sela) | Tree-Search Enhanced LLM Agents for AutoML using MCTS. Part of MetaGPT. | ![GitHub stars](https://img.shields.io/github/stars/FoundationAgents/MetaGPT?style=flat-square) |
 
 ---
@@ -196,6 +197,15 @@ This repository runs a weekly **Research Assistant Agent** via GitHub Actions to
 - **CastWorld: Benchmarking Context-Aware Agentic Time Series Forecasting Beyond Predictive Accuracy** (2026) - [Paper](https://arxiv.org/abs/2611.15262) | [Code](https://github.com/CastWorld-Bench/CastWorld)
   Benchmark with 25 real-world datasets across 8 domains and a 49-tool harness that revises forecasts as agents gather evidence. The paper reports that allowing evidence acquisition during refinement improves task-aware forecast scores for all three evaluated models.
 
+- **The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents** (NeurIPS 2026 Workshop) - [Paper](https://arxiv.org/abs/2612.02507)
+  Null-control study of research agents on a tabular classification task where every patch leaves validation accuracy unchanged. At a 2.5 point displayed score gap, the paper reports higher false-claim rates under a goal-directed yes-or-no protocol than under an honest protocol for all nine model configurations, including a rise from 16% (5 of 32) to 96% (23 of 24) for Claude Opus 4.5.
+
+- **Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research** (2026) - [Paper](https://arxiv.org/abs/2612.03329) | [Code](https://github.com/imbernoulli/fantastic-ml) | [Project](https://fantastic-ml.com)
+  Expert-verified benchmark of 48 frontier ML research tasks, plus FanML-Alchemy, a question-answering set that predicts agent performance without a full run. The paper reports that on 45 of 48 tasks at least one frontier model outperforms the best human method, while expert review finds some non-trivial improvements and mostly shallow reuse of existing techniques.
+
+- **Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm** (2026) - [Paper](https://arxiv.org/abs/2612.07445) | [Code](https://github.com/AMD-AGI/Repo2Reproduce)
+  Skill-guided agent that recovers a paper's experimental settings, runs the experiment, and checks the reported claim, including ROCm porting. On Repo2ReproduceBench (25 tasks), the paper reports the claim-level match rate rising from 52% to 84% versus a general-purpose coding agent.
+
 ### Autonomous Data Science Agents
 
 *LLM agents for end-to-end data science automation with case-based reasoning and knowledge retrieval.*
@@ -217,6 +227,9 @@ This repository runs a weekly **Research Assistant Agent** via GitHub Actions to
 
 - **BobFlow: Towards Human-Agent Collaborative Data Science Using Dataflows** (2026) - [Paper](https://arxiv.org/abs/2611.05761) | [Code](https://github.com/Texera/bobflow)
   An agent iteratively builds and executes dataflow programs for data science tasks, while an analyst can inspect and correct the workflow. The paper reports accuracy gains of up to 18.6 points at just over one third the inference cost of a script-based ReAct agent.
+
+- **Copanion: Towards a Trustworthy Autonomous Research Agent** (2026) - [Paper](https://arxiv.org/abs/2612.04936)
+  Research agent that evolves methods from experience, records evidence contracts, and accepts intermittent human steering. Across open-ended research, ML engineering, and LLM post-training, the paper reports 7.0% higher paper-review scores than the strongest baseline, recommender models above human-designed and Codex-developed methods, and 25% higher reasoning accuracy than Codex on post-training.
 
 ### Multi-Agent Systems
 
@@ -331,6 +344,15 @@ This repository runs a weekly **Research Assistant Agent** via GitHub Actions to
 - **AutoManifold: Agentic Design of Data Visualisation Algorithms via Manifold Embedding** (NeurIPS 2026) - [Paper](https://arxiv.org/abs/2611.13710) | [Code](https://github.com/buraksusam/AutoManifold_NeurIPS2026)
   Multi-agent pipeline that designs, implements, and revises manifold-embedding algorithms for user-specified structural priorities. The paper compares the generated algorithms with t-SNE, UMAP, and PaCMAP and reports that priority-conditioned synthesis can outperform those hand-designed methods.
 
+- **MESH: Co-Evolving Beliefs and Solutions for Recursively Self-Improving Discovery** (2026) - [Paper](https://arxiv.org/abs/2612.00733)
+  Search controller that keeps explicit hypotheses and spends the execution budget on beliefs that have produced measured improvements. On 19 tasks from MLGym and MLE-bench, the paper reports the best score on 17 of them against linear, tree, and graph search under the same workers and budgets.
+
+- **Think Again: Self-challenging Interventions for Autonomous ML Research** (2026) - [Paper](https://arxiv.org/abs/2612.01040)
+  Research harness that periodically forces an agent to implement an alternative architecture, then trains the edited program under a fixed budget. Across six ML research tasks, 108 runs, and 832 interventions, the paper reports more architectural exploration and a pooled probability of 0.72 that a treated run beats its matched control on best-so-far improvement.
+
+- **AutoModelX: Long-Horizon AutoResearch for Industrial Machine Learning** (2026) - [Paper](https://arxiv.org/abs/2612.03221)
+  Separates fast multi-expert proposal search from asynchronous staged verification, with diagnostic reflection and hierarchical memory. The paper reports beating a public fixed-time language-modelling baseline in under a third of the recorded rounds, a 68.0% training-time cut under an accuracy guardrail, and online advertising gains of 2.03% on a core metric plus 85.7% and 6.4% on an efficiency metric in two verticals.
+
 ### Domain-Specific Agentic ML
 
 *Agentic systems tailored for specific ML domains.*
@@ -353,7 +375,7 @@ This repository runs a weekly **Research Assistant Agent** via GitHub Actions to
 - **TS-Agent: Structured Agentic Workflows for Financial Time-Series Modeling** (2025) - [Paper](https://arxiv.org/abs/2508.13915)  
   Modular framework for financial forecasting with structured knowledge banks.
 
-- **InternAgent-1.5: A Unified Agentic Framework for Long-Horizon Autonomous Scientific Discovery** (2026) - [Paper](https://arxiv.org/abs/2602.08990) | [Code](https://github.com/InternScience/InternAgent)
+- **InternAgent-1.5: A Unified Agentic Framework for Long-Horizon Autonomous Scientific Discovery** (2026) - [Paper](https://arxiv.org/abs/2602.08990) | [Code](https://github.com/InternScience/SageAgent)
   Generation, verification, and evolution subsystems for extended discovery cycles, including autonomous design of methods for core machine learning problems.
 
 - **A Multi-Agent Framework for Automated Machine Learning with Evidence-based Planning for Medical Image Analysis** (2026) - [Paper](https://arxiv.org/abs/2610.28410)
@@ -364,6 +386,12 @@ This repository runs a weekly **Research Assistant Agent** via GitHub Actions to
 
 - **Gradient-Aware AI Agents for Autonomous Turbulence Model Discovery via Differentiable CFD** (2026) - [Paper](https://arxiv.org/abs/2611.16082)
   Agents propose closures, build differentiable training programs, and revise them from simulation outcomes and gradients. The paper reports that gradient-based training recovers reference coefficients that forward evaluation alone does not reach within the same budget, and that the agents discover analytical and neural closures with better agreement to the targeted statistics.
+
+- **Agentic Orchestration of Hybrid Physics-Machine Learning Solvers for Periodic Wake Flows** (2026) - [Paper](https://arxiv.org/abs/2612.00642)
+  An LLM proposes and revises orchestration settings for a hybrid wake solver from numerical diagnostics, without using the stored reference trajectory. At Reynolds numbers 100, 200, and 300, the paper reports median mean relative velocity errors of 0.042, 0.089, and 0.138 versus 0.383, 0.461, and 0.567 for accelerated-only integration.
+
+- **Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery** (2026) - [Paper](https://arxiv.org/abs/2612.07372)
+  Propose-execute-evaluate loop that edits one dataset-agnostic predict function and keeps a change only when a frozen holdout improves. On the M5 benchmark, the paper reports seasonal-naive WRMSSE falling from 0.807 to 0.542.
 
 ### LLM-Based ML Optimization
 
@@ -410,6 +438,12 @@ This repository runs a weekly **Research Assistant Agent** via GitHub Actions to
 
 - **Large Language Models as a Universal Searcher for Open-World Automated Machine Learning** (2026) - [Paper](https://arxiv.org/abs/2611.12791)
   NCode encodes architecture, training-hyperparameter, and data-ratio choices as one sequence so an LLM searcher can jointly optimize them without task-specific fine-tuning. The paper reports cross-modality transfer from a single vision domain, including a GenEval score of 0.91 for a jointly optimized billion-parameter diffusion transformer that required 896 GPU-days.
+
+- **SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills** (2026) - [Paper](https://arxiv.org/abs/2612.04441)
+  Evolves the skills of a production agent that runs training, evaluation, and deployment on Tencent's ML platform, using execution records as feedback. Over the latest three months of a six-month deployment, the paper reports skill-related task deficiencies falling from 15.29% to 3.05%, and deficiency-free tasks rising from 68.75% to 89.19%.
+
+- **HyperInfraRSI: Evidence-Guided Optimization of Distributed Model Training** (2026) - [Paper](https://arxiv.org/abs/2612.05885)
+  A planning agent proposes training-code and configuration changes, and a trial controller accepts a change only after numerical and timing checks. On Qwen3.5-9B, the paper reports model FLOPs utilization rising from 6.41% to 36.44% at fixed work on eight dies.
 
 ### Surveys
 
@@ -469,6 +503,7 @@ This repository runs a weekly **Research Assistant Agent** via GitHub Actions to
 | DS-1000 | 1,000 data science code generation problems from StackOverflow across 7 libraries. | [Paper](https://arxiv.org/abs/2211.11501) |
 | DSAgentBench | 275 real-computer tasks covering end-to-end data-science workflows. | [Paper](https://arxiv.org/abs/2608.10366) \| [GitHub](https://github.com/vis-nlp/DSAgentBench) |
 | DSGym | Modular task suite and execution environment for evaluating and training data science agents. | [Paper](https://arxiv.org/abs/2601.16344) \| [GitHub](https://github.com/fannie1208/DSGym) |
+| FantasticML | 48 expert-verified frontier ML research tasks for coding agents, with FanML-Alchemy for predicting performance without a full run. | [Paper](https://arxiv.org/abs/2612.03329) \| [GitHub](https://github.com/imbernoulli/fantastic-ml) \| [Project](https://fantastic-ml.com) |
 | FML-bench | 18 fundamental ML research tasks with process-level metrics for agent search dynamics. | [Paper](https://arxiv.org/abs/2605.17373) \| [GitHub](https://github.com/qrzou/FML-bench) |
 | GAIA | General AI Assistants benchmark testing real-world reasoning and tool use. | [Paper](https://arxiv.org/abs/2311.12983) |
 | HuDS-Bench | 200 dataset-search queries with graded judgments for training-data agents. | [Paper](https://arxiv.org/abs/2610.39608) \| [GitHub](https://github.com/nju-websoft/AgenticDS) |
@@ -482,6 +517,7 @@ This repository runs a weekly **Research Assistant Agent** via GitHub Actions to
 | PostTrainBench | Agents post-train a base LLM for 10 hours on one H100, with no prescribed strategy. | [Paper](https://arxiv.org/abs/2603.08640) \| [GitHub](https://github.com/aisa-group/PostTrainBench) |
 | ProgramSelectBench | 16,977 agent-generated and human-engineered semi-supervised learning programs. | [Paper](https://arxiv.org/abs/2611.17323) \| [Data](https://huggingface.co/datasets/ethan-y-lin/ProgramSelectBench) |
 | RECLAIM | 100 NeurIPS 2025 papers for reproducing a pre-specified machine learning claim. | [Paper](https://arxiv.org/abs/2609.28850) |
+| Repo2ReproduceBench | 25 tasks that ask an agent to reproduce a paper-reported ML result from the paper and its official repository. | [Paper](https://arxiv.org/abs/2612.07445) \| [GitHub](https://github.com/AMD-AGI/Repo2Reproduce) |
 | ReproBridge-Bench | 1,029 reproduction tasks from 387 experiments across 36 machine learning papers. | [Paper](https://arxiv.org/abs/2611.08452) \| [Project](https://wyyyb.github.io/reprobridge_website/) |
 | RSI-Dojo | 281 executable post-training environments for teaching agents to train models. | [Paper](https://arxiv.org/abs/2611.03698) |
 
