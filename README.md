@@ -206,6 +206,12 @@ This repository runs a weekly **Research Assistant Agent** via GitHub Actions to
 - **Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm** (2026) - [Paper](https://arxiv.org/abs/2612.07445) | [Code](https://github.com/AMD-AGI/Repo2Reproduce)
   Skill-guided agent that recovers a paper's experimental settings, runs the experiment, and checks the reported claim, including ROCm porting. On Repo2ReproduceBench (25 tasks), the paper reports the claim-level match rate rising from 52% to 84% versus a general-purpose coding agent.
 
+- **A harness for evaluating coding agents that build surrogate models** (2026) - [Paper](https://arxiv.org/abs/2612.39727) | [Code](https://github.com/PredictiveScienceLab/surrogate-agent-harness)
+  Harness that freezes the task, time limit, session isolation, and grading on a held-out test set while varying only the tooling given to a coding agent that must deliver a surrogate model. Across 10 problems, from tabular datasets to PDE solves, and three tooling levels, the paper reports a passing surrogate in 283 of 300 sessions.
+
+- **DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma** (2026) - [Paper](https://arxiv.org/abs/2612.40388) | [Code](https://github.com/SEEK-Bio/DogmaBench) | [Data](https://huggingface.co/datasets/SEEK-Bio/DogmaBench) | [Project](https://dogmabench.com/)
+  46 long-horizon tasks built from published wet-lab experiments across DNA, RNA, protein, and cross-modal complexes, graded in isolated containers. The paper reports that the top system solves 67.4% of tasks.
+
 ### Autonomous Data Science Agents
 
 *LLM agents for end-to-end data science automation with case-based reasoning and knowledge retrieval.*
@@ -500,6 +506,7 @@ This repository runs a weekly **Research Assistant Agent** via GitHub Actions to
 | Continual AutoResearch | Matched task streams for testing whether ML research agents reuse experience across problems. | [Paper](https://arxiv.org/abs/2611.05108) |
 | DataSciBench | Comprehensive data science benchmark with TFC framework for LLM evaluation. | [Paper](https://arxiv.org/abs/2502.13897) \| [GitHub](https://github.com/THUDM/DataSciBench) |
 | DeltaML-Bench | 48 repository tasks that ask agents to improve published ML baselines. | [Paper](https://arxiv.org/abs/2608.19653) \| [GitHub](https://github.com/AlgorithmicResearchGroup/deltaml-bench-vivaria) |
+| DogmaBench | 46 biomolecular research tasks across DNA, RNA, protein, and cross-modal complexes for AI agents. | [Paper](https://arxiv.org/abs/2612.40388) \| [GitHub](https://github.com/SEEK-Bio/DogmaBench) \| [Data](https://huggingface.co/datasets/SEEK-Bio/DogmaBench) \| [Project](https://dogmabench.com/) |
 | DS-1000 | 1,000 data science code generation problems from StackOverflow across 7 libraries. | [Paper](https://arxiv.org/abs/2211.11501) |
 | DSAgentBench | 275 real-computer tasks covering end-to-end data-science workflows. | [Paper](https://arxiv.org/abs/2608.10366) \| [GitHub](https://github.com/vis-nlp/DSAgentBench) |
 | DSGym | Modular task suite and execution environment for evaluating and training data science agents. | [Paper](https://arxiv.org/abs/2601.16344) \| [GitHub](https://github.com/fannie1208/DSGym) |
